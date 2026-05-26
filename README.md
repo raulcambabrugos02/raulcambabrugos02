@@ -28,7 +28,7 @@ boolean openToWork = true;
 
 ## 📂 What you'll find here
 
-Academic and personal projects from my Information Systems Engineering degree — OOP, data structures, databases, and more. Each repo includes a README with context, setup instructions, and what I learned building it.
+Academic and personal projects  — OOP, data structures, databases, and more. Each repo includes a README with context, setup instructions, and what I learned building it.
 
 ---
 
